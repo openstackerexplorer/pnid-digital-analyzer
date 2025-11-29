@@ -1,0 +1,5 @@
+{
+  "name": "Copy of P&ID Digitizer",
+  "description": "A professional tool to digitize, analyze, and extract structured data from Plant Piping and Instrumentation Diagram (P&ID) PDF files using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
