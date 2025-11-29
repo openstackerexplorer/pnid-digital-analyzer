@@ -36,7 +36,7 @@ A professional Digital Twin editor for Piping and Instrumentation Diagrams (P&ID
 
 3.  Set up your environment variables:
     ```bash
-    cp .env.example .env
+    cp .env.local .env
     ```
     Open `.env` and paste your Gemini API Key. You can name the variable `API_KEY` or `VITE_API_KEY`:
     ```env
