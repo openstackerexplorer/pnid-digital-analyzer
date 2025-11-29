@@ -226,6 +226,7 @@ function App() {
           <div className="flex-1 flex flex-col items-center justify-center p-8 overflow-y-auto animate-in fade-in duration-700">
              <div className="max-w-xl space-y-4 text-center">
                <h2 className="text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                
                  Transform Static P&IDs into <br/><span className="text-blue-600">Digital Twins</span>
                </h2>
                <p className="text-lg text-slate-500 leading-relaxed">
