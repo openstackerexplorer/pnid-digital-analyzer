@@ -3,7 +3,7 @@
 
 A professional Digital Twin editor for Piping and Instrumentation Diagrams (P&IDs). This application uses Google's Gemini 2.5 Flash and Gemini 3 Pro models to extract components, trace flow lines, and validate engineering designs against safety standards.
 
-![App Screenshot](https://via.placeholder.com/800x450?text=P%26ID+Digitizer+Preview)
+[![Watch the video](apppreview.png)](apprecording.webm)
 
 ## Features
 
